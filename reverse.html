@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+        
+        .box{
+            width:1257px;
+            height:100px;
+            border-radius:20px;
+            border-color:rgb(58, 56, 56);
+            background-color:black;
+            color:aliceblue;
+            text-align: center;
+            padding:30px;
+            font-size: 60px;
+
+
+        }
+        #result{
+            width:1257px;
+            height:100px;
+            border-radius:20px;
+            border-color:rgb(58, 56, 56);
+            background-color:black;
+            color:aliceblue;
+            text-align: center;
+            padding:30px;
+            font-size: 30px;
+
+
+        }
+    </style>
+</head>
+<body>
+    <h1 class="box">Palindrome app</h1>
+    <p id="result"></p>
+    <script>
+        function palindrome(myString){
+            var input=myString.replace(/[^a-z0-9]/ig,"").toLowerCase()
+
+            var reversedInput=input.split('').reverse().join("")
+            if(input==reversedInput){
+                document.getElementById("result").innerHTML="Your word "+input+" is a palindrome. "
+            }
+            else{
+                document.getElementById("result").innerHTML = "Your word "+input+" is not a palindrome. "
+            }
+           
+        }
+         palindrome("klfdjlkdfjgbikdfjgksofjgkdjsdkjkwsdrj")
+    </script>
+    
+</body>
+</html>
